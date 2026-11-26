@@ -27,6 +27,8 @@ LINE = (
     "the jury, the witness, and the group chat."
 )
 
+# Verified by running main.py: entry.txt holds this 103-character line
+# plus one trailing newline (104 bytes), inside the bounty gate of 1..200.
 MAX_CHARS = 200
 
 
